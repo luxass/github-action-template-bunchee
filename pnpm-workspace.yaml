@@ -13,7 +13,7 @@ catalogs:
     "@actions/core": 3.0.1
 
   dev:
-    bunchee: 7.2.0
+    bunchee: 7.2.1
     oxfmt: 0.83.0
     oxlint: 1.98.0
     oxlint-tsgolint: 7.1.2000
